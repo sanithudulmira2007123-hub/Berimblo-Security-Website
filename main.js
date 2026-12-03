@@ -1,0 +1,3 @@
+document.getElementById("menu").onclick=function(){document.getElementById("nav").classList.toggle("open")};
+var c=document.getElementById("clock");if(c)setInterval(function(){c.textContent="LIVE  "+new Date().toLocaleString("en-GB",{timeZone:"Asia/Colombo"}).replace(",","")},1000);
+var f=document.getElementById("cf");if(f)f.onsubmit=function(e){e.preventDefault();var d=new FormData(f);location.href="mailto:sanithudulmira2007123@gmail.com?subject="+encodeURIComponent("Enquiry from "+d.get("name"))+"&body="+encodeURIComponent(d.get("message")+"\n\nName: "+d.get("name")+"\nPhone: "+d.get("phone")+"\nEmail: "+d.get("email"))};
